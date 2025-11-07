@@ -1,1 +1,32 @@
-{"_seq": 0, "itens": {}}
+{
+  "_seq": 3,
+  "itens": {
+    "rs-0001": {
+      "reserva_id": "rs-0001",
+      "nome": "Ana Silva",
+      "cpf": "11122233344",
+      "destino": "Vitoria",
+      "datahora": "2025-11-22T08:00",
+      "valor": 79.9,
+      "status": "CONFIRMADA"
+    },
+    "rs-0002": {
+      "reserva_id": "rs-0002",
+      "nome": "Bruno Souza",
+      "cpf": "22233344455",
+      "destino": "Vitoria",
+      "datahora": "2025-11-22T08:00",
+      "valor": 79.9,
+      "status": "CONFIRMADA"
+    },
+    "rs-0003": {
+      "reserva_id": "rs-0003",
+      "nome": "Diego Lima",
+      "cpf": "44455566677",
+      "destino": "Rio de Janeiro",
+      "datahora": "2025-11-22T07:15",
+      "valor": 129.0,
+      "status": "CONFIRMADA"
+    }
+  }
+}

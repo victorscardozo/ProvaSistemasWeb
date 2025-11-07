@@ -1,12 +1,33 @@
 {
   "Vitoria": [
-    {"datahora": "2025-11-22T08:00", "total_assentos": 2, "reservas": []},
-    {"datahora": "2025-11-22T18:30", "total_assentos": 3, "reservas": []}
+    {
+      "datahora": "2025-11-22T08:00",
+      "total_assentos": 2,
+      "reservas": [
+        "rs-0001",
+        "rs-0002"
+      ]
+    },
+    {
+      "datahora": "2025-11-22T18:30",
+      "total_assentos": 3,
+      "reservas": []
+    }
   ],
   "Rio de Janeiro": [
-    {"datahora": "2025-11-22T07:15", "total_assentos": 2, "reservas": []}
+    {
+      "datahora": "2025-11-22T07:15",
+      "total_assentos": 2,
+      "reservas": [
+        "rs-0003"
+      ]
+    }
   ],
   "Sao Paulo": [
-    {"datahora": "2025-11-23T06:00", "total_assentos": 1, "reservas": []}
+    {
+      "datahora": "2025-11-23T06:00",
+      "total_assentos": 1,
+      "reservas": []
+    }
   ]
 }
